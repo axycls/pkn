@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Soal PPKn - Pancasila & NKRI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">Website belajar interaktif</p>
+      <h1>Soal PPKn: Pancasila, Toleransi, dan NKRI</h1>
+      <p class="subtitle">
+        Beranda memuat seluruh soal beserta jawaban uraian. Bagian kuis menampilkan soal
+        dalam bentuk card, dan jika jawaban salah maka kunci jawaban serta pembahasannya akan muncul.
+      </p>
+      <div class="nav-buttons">
+        <button class="nav-btn active" data-target="beranda">Beranda</button>
+        <button class="nav-btn" data-target="quizA">Quiz Paket A</button>
+        <button class="nav-btn" data-target="quizB">Quiz Paket B</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="beranda" class="page active"></section>
+    <section id="quizA" class="page"></section>
+    <section id="quizB" class="page"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Dibuat untuk pembelajaran PPKn dengan tampilan card, evaluasi jawaban, dan pembahasan lengkap.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.QA_DATA = {
+      paketA: [
+        {
+          id: "A1",
+          question: "Pancasila tidak hanya dijadikan dasar negara, tetapi juga pedoman hidup bangsa Indonesia. Mengapa nilai-nilai Pancasila harus diterapkan dalam kehidupan sehari-hari?",
+          options: [
+            "Karena Pancasila hanya penting saat upacara bendera.",
+            "Karena nilai Pancasila membentuk sikap, keputusan, dan hubungan sosial agar kehidupan berbangsa tetap tertib, adil, dan harmonis.",
+            "Karena Pancasila hanya berlaku bagi pejabat negara.",
+            "Karena Pancasila digunakan untuk menghafal sejarah nasional saja."
+          ],
+          answer: 1,
+          keyword: "Nilai Pancasila harus diterapkan karena menjadi pedoman sikap dalam keluarga, sekolah, masyarakat, dan negara. Penerapan itu menumbuhkan tanggung jawab, keadilan, persatuan, gotong royong, dan penghormatan terhadap hak orang lain sehingga kehidupan bersama lebih tertib dan harmonis.",
+          explanation: "Pancasila bukan sekadar dasar negara secara formal, tetapi juga panduan moral dan sosial. Jika nilai ketuhanan, kemanusiaan, persatuan, musyawarah, dan keadilan diterapkan setiap hari, masyarakat akan lebih menghargai sesama, tidak mudah terpecah, serta mampu menjaga kehidupan berbangsa yang damai dan beradab."
+        },
+        {
+          id: "A2",
+          question: "Jelaskan hubungan antara sila Ketuhanan Yang Maha Esa dengan sikap toleransi antar umat beragama.",
+          options: [
+            "Sila pertama mengajarkan bahwa hanya satu agama yang boleh dihormati.",
+            "Sila pertama mendorong setiap orang beribadah dengan keyakinannya sekaligus menghormati kebebasan orang lain untuk beragama dan beribadah.",
+            "Sila pertama berarti urusan agama tidak perlu dihargai di masyarakat.",
+            "Sila pertama hanya berlaku di tempat ibadah."
+          ],
+          answer: 1,
+          keyword: "Sila Ketuhanan Yang Maha Esa menegaskan bahwa bangsa Indonesia mengakui keberadaan Tuhan dan menghormati kebebasan tiap warga untuk memeluk agama. Karena itu, toleransi menjadi sikap wajib berupa saling menghormati ibadah, tidak memaksa keyakinan, dan hidup rukun antar umat beragama.",
+          explanation: "Keimanan dalam Pancasila tidak boleh melahirkan fanatisme yang merendahkan orang lain. Justru, sila pertama menuntun warga negara untuk beriman secara beradab, yaitu menjalankan ajaran agama masing-masing sambil menjaga kedamaian, menghormati perbedaan, dan menolak diskriminasi antar pemeluk agama."
+        },
+        {
+          id: "A3",
+          question: "Seseorang menyebarkan berita yang belum jelas kebenarannya melalui media sosial hingga menimbulkan konflik masyarakat. Evaluasilah tindakan tersebut!",
+          options: [
+            "Tindakan itu wajar karena media sosial adalah ruang bebas tanpa tanggung jawab.",
+            "Tindakan itu benar jika bertujuan menarik perhatian publik.",
+            "Tindakan itu salah karena bertentangan dengan nilai kemanusiaan, persatuan, dan tanggung jawab; hoaks dapat memecah masyarakat dan merugikan banyak pihak.",
+            "Tindakan itu tidak masalah selama pelaku tidak meminta maaf."
+          ],
+          answer: 2,
+          keyword: "Menyebarkan berita yang belum terbukti adalah tindakan tidak bertanggung jawab. Perbuatan itu melanggar nilai kejujuran, kemanusiaan, dan persatuan karena dapat memicu kebencian, keresahan, fitnah, dan konflik sosial. Sebelum membagikan informasi, seseorang wajib memeriksa fakta dan sumbernya.",
+          explanation: "Dalam kehidupan digital, kebebasan berpendapat harus diiringi etika dan tanggung jawab. Hoaks dapat merusak nama baik, memecah hubungan sosial, dan mengganggu ketertiban umum. Sikap yang sesuai Pancasila adalah berhati-hati, tabayun, memeriksa kebenaran informasi, serta tidak memperkeruh keadaan."
+        },
+        {
+          id: "A4",
+          question: "Bagaimana cara peserta didik mewujudkan harmoni dalam keberagaman di lingkungan sekolah?",
+          options: [
+            "Hanya berteman dengan kelompok yang sama agar tidak terjadi konflik.",
+            "Membiarkan teman yang berbeda latar belakang selama tidak mengganggu.",
+            "Menghargai perbedaan suku, agama, budaya, dan pendapat; bekerja sama, tidak mengejek, serta aktif dalam kegiatan bersama yang inklusif.",
+            "Meminta semua teman mengikuti kebiasaan satu kelompok mayoritas."
+          ],
+          answer: 2,
+          keyword: "Peserta didik dapat mewujudkan harmoni dengan saling menghormati perbedaan, berteman tanpa membeda-bedakan, bekerja sama dalam belajar, menghindari perundungan, dan menyelesaikan masalah lewat dialog. Sikap tersebut membangun sekolah yang aman, nyaman, dan bersatu.",
+          explanation: "Lingkungan sekolah adalah tempat belajar hidup bersama. Saat siswa bersikap terbuka, mau bekerja sama, dan menghargai keberagaman, sekolah menjadi ruang yang adil dan damai. Harmoni bukan berarti semua harus sama, melainkan mampu hidup rukun di tengah perbedaan."
+        },
+        {
+          id: "A5",
+          question: "Sebuah kelompok masyarakat mengutamakan kepentingan golongan sendiri hingga merugikan kepentingan bangsa. Analisislah dampak tindakan tersebut terhadap NKRI!",
+          options: [
+            "Tindakan itu memperkuat persatuan nasional karena setiap golongan bebas menang sendiri.",
+            "Tindakan itu tidak memengaruhi NKRI selama kelompok tersebut kuat.",
+            "Tindakan itu dapat melemahkan persatuan, menimbulkan konflik, kecemburuan sosial, ketidakadilan, dan mengancam keutuhan NKRI.",
+            "Tindakan itu bermanfaat karena bangsa tidak perlu memikirkan kepentingan bersama."
+          ],
+          answer: 2,
+          keyword: "Mengutamakan kepentingan golongan sendiri dapat merusak persatuan nasional. Dampaknya antara lain muncul konflik antarkelompok, melemahnya solidaritas, ketidakadilan, hilangnya rasa kebangsaan, dan ancaman terhadap keutuhan NKRI karena kepentingan bersama tidak lagi diutamakan.",
+          explanation: "NKRI berdiri di atas semangat persatuan dalam keberagaman. Jika suatu kelompok hanya mengejar keuntungan sendiri, maka rasa saling percaya akan menurun dan potensi perpecahan meningkat. Karena itu, setiap warga harus menempatkan kepentingan bangsa di atas kepentingan golongan."
+        }
+      ],
+      paketB: [
+        {
+          id: "B1",
+          question: "Seorang siswa enggan bergaul dengan teman yang berbeda suku. Analisis perilaku tersebut berdasarkan nilai-nilai Pancasila.",
+          options: [
+            "Perilaku itu sesuai Pancasila karena setiap orang bebas memilih teman dari sukunya saja.",
+            "Perilaku itu kurang sesuai dengan Pancasila karena bertentangan dengan nilai kemanusiaan dan persatuan yang menuntut penghargaan terhadap sesama tanpa diskriminasi.",
+            "Perilaku itu benar asal dilakukan diam-diam.",
+            "Perilaku itu tidak terkait dengan Pancasila sama sekali."
+          ],
+          answer: 1,
+          keyword: "Enggan bergaul karena perbedaan suku merupakan sikap diskriminatif yang tidak sesuai dengan Pancasila. Perilaku tersebut bertentangan dengan sila kedua dan ketiga karena tidak menghargai martabat sesama manusia serta melemahkan persatuan.",
+          explanation: "Pancasila mengajarkan bahwa setiap manusia memiliki kedudukan yang sama dan harus diperlakukan dengan hormat. Menolak berteman karena suku dapat menumbuhkan prasangka, memicu perpecahan, dan menghambat terciptanya lingkungan sekolah yang inklusif serta bersatu."
+        },
+        {
+          id: "B2",
+          question: "Mengapa musyawarah mufakat dianggap sebagai ciri khas Pancasila?",
+          options: [
+            "Karena keputusan harus selalu ditentukan oleh kelompok paling kuat.",
+            "Karena musyawarah mufakat mencerminkan semangat kekeluargaan, menghargai pendapat, dan mencari keputusan bersama demi kepentingan bersama.",
+            "Karena musyawarah hanya digunakan dalam urusan adat tertentu.",
+            "Karena mufakat berarti semua orang harus diam mengikuti satu pendapat."
+          ],
+          answer: 1,
+          keyword: "Musyawarah mufakat menjadi ciri khas Pancasila karena menempatkan dialog, kebersamaan, dan kepentingan umum di atas ego pribadi. Cara ini mencerminkan sila keempat yang menekankan kebijaksanaan, penghormatan terhadap pendapat, dan keputusan bersama yang adil.",
+          explanation: "Dalam Pancasila, demokrasi tidak hanya soal suara terbanyak, tetapi juga soal proses yang beradab. Musyawarah memberi ruang bagi semua pihak untuk didengar sehingga keputusan yang diambil lebih bijak, diterima bersama, dan menjaga persatuan."
+        },
+        {
+          id: "B3",
+          question: "Indonesia memiliki keragaman suku, budaya, agama, dan ras. Mengapa keberagaman bisa menjadi kekuatan bangsa?",
+          options: [
+            "Karena keberagaman membuat bangsa lebih mudah terpecah.",
+            "Karena keberagaman memberi banyak potensi, gagasan, budaya, dan kerja sama yang dapat memperkaya identitas nasional serta memperkuat persatuan jika dikelola dengan baik.",
+            "Karena keberagaman hanya berguna untuk pariwisata.",
+            "Karena keberagaman berarti semua daerah harus sama."
+          ],
+          answer: 1,
+          keyword: "Keberagaman menjadi kekuatan bangsa karena menghasilkan kekayaan budaya, sudut pandang, kreativitas, dan potensi kerja sama yang luas. Jika disatukan dengan semangat Bhinneka Tunggal Ika, perbedaan justru memperkaya identitas nasional dan memperkuat ketahanan bangsa.",
+          explanation: "Bangsa yang beragam memiliki sumber daya sosial dan budaya yang besar. Keragaman melatih masyarakat untuk saling belajar, beradaptasi, dan bekerja sama. Ketika dikelola dengan toleransi dan keadilan, perbedaan menjadi modal besar bagi kemajuan Indonesia."
+        },
+        {
+          id: "B4",
+          question: "Analisis dampak positif toleransi terhadap kehidupan masyarakat Indonesia.",
+          options: [
+            "Toleransi membuat masyarakat kehilangan identitas.",
+            "Toleransi hanya bermanfaat di sekolah, bukan di masyarakat.",
+            "Toleransi menciptakan kedamaian, mengurangi konflik, memperkuat persatuan, mendorong kerja sama, dan membuat kehidupan sosial lebih aman serta harmonis.",
+            "Toleransi berarti semua keyakinan harus disamakan."
+          ],
+          answer: 2,
+          keyword: "Toleransi berdampak positif karena menciptakan rasa aman, memperkuat persatuan, mengurangi konflik, dan memudahkan kerja sama antarwarga. Dalam masyarakat yang toleran, perbedaan tidak menjadi sumber permusuhan, melainkan dasar hidup bersama secara damai.",
+          explanation: "Indonesia yang majemuk memerlukan toleransi agar kehidupan sosial tetap stabil. Saat warga menghormati perbedaan, proses belajar, bekerja, beribadah, dan bermasyarakat berjalan lebih baik. Toleransi juga menumbuhkan solidaritas dan saling percaya."
+        },
+        {
+          id: "B5",
+          question: "Bagaimana perkembangan teknologi menjadi tantangan bagi keutuhan NKRI?",
+          options: [
+            "Teknologi selalu membawa dampak positif sehingga tidak perlu diwaspadai.",
+            "Teknologi menjadi tantangan jika disalahgunakan untuk menyebar hoaks, ujaran kebencian, radikalisme, penipuan, dan provokasi yang dapat memecah persatuan bangsa.",
+            "Teknologi hanya berpengaruh pada bidang hiburan.",
+            "Teknologi membuat nilai kebangsaan otomatis semakin kuat tanpa usaha."
+          ],
+          answer: 1,
+          keyword: "Perkembangan teknologi menjadi tantangan bagi keutuhan NKRI ketika digunakan untuk menyebarkan hoaks, ujaran kebencian, propaganda, atau paham yang memecah belah. Karena itu, masyarakat perlu literasi digital, etika bermedia, dan sikap kritis agar persatuan tetap terjaga.",
+          explanation: "Teknologi mempercepat arus informasi, tetapi juga mempercepat penyebaran pengaruh negatif. Tanpa kemampuan memilah informasi, masyarakat mudah terprovokasi. Menjaga NKRI di era digital berarti menggunakan teknologi secara bijak, bertanggung jawab, dan berorientasi pada persatuan."
+        }
+      ]
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
